@@ -1,6 +1,6 @@
 # Govind Solar website
 
-A fast, mobile-first website for Govind Solar, Jaipur. It is plain HTML, CSS and JavaScript with no build step, so it publishes on GitHub Pages or Vercel as it is.
+A fast, mobile-first website for Govind Solar, Jaipur. It is plain HTML, CSS and JavaScript with no build step, so it publishes on Cloudflare or GitHub Pages as it is.
 
 ## What is in the folder
 
@@ -14,6 +14,8 @@ A fast, mobile-first website for Govind Solar, Jaipur. It is plain HTML, CSS and
 | `assets/brands/` | Logos of the equipment brands shown in "Brands & Technology We Work With" |
 | `assets/img/` | Photos, in WebP, each saved in two or three sizes |
 | `Logo.jpeg` | The original logo file, kept as the source. The page does not load it |
+| `wrangler.jsonc` | Cloudflare settings: the project name and which folder to publish |
+| `.assetsignore` | Files Cloudflare must not publish, such as this README |
 
 ## Publish with GitHub Pages
 
@@ -24,14 +26,16 @@ A fast, mobile-first website for Govind Solar, Jaipur. It is plain HTML, CSS and
 5. Select branch **main** and folder **/(root)**, then click **Save**.
 6. Wait a few minutes. GitHub shows the live address in the Pages section.
 
-## Publish on Vercel
+## Publish on Cloudflare (free)
 
-Vercel's free Hobby plan is for personal, non-commercial use only. A business site like this one needs the paid Pro plan.
+The site is published with Cloudflare Workers, which Cloudflare recommends for new static sites. Its files are served free, with no limit on visits.
 
-1. Put this folder in a GitHub repository. It can be public or private.
-2. Sign in at vercel.com with GitHub, choose **Add New → Project** and import the repository.
-3. Leave the framework preset as **Other**, with no build command and no output directory, and click **Deploy**.
-4. From then on, every change pushed to the repository's main branch goes live by itself.
+1. Sign up at cloudflare.com with the business email.
+2. Open **Workers & Pages → Create application**, choose to import a repository, pick **GitHub**, and give Cloudflare access to `GovindSolar/govind-solar-website`.
+3. Keep the project name **govind-solar-website**. It must match the `name` in `wrangler.jsonc`, or the deploy fails.
+4. Leave the build command empty and the deploy command as `npx wrangler deploy`, then click **Save and Deploy**.
+5. The site goes live at `govind-solar-website.<your-subdomain>.workers.dev`. From then on, every change pushed to the main branch goes live by itself.
+6. Cloudflare says `workers.dev` addresses are meant for hobby projects, so give the business its own domain. Add the domain to Cloudflare, then open the project's **Settings → Domains & Routes → Add → Custom Domain**.
 
 The fonts load from Google Fonts. If they cannot load, the page falls back to the device's own fonts and still works.
 
