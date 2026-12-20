@@ -26,6 +26,8 @@ A fast, mobile-first website for Govind Solar, Jaipur. It is plain HTML, CSS and
 
 ## Publish on Vercel
 
+Vercel's free Hobby plan is for personal, non-commercial use only. A business site like this one needs the paid Pro plan.
+
 1. Put this folder in a GitHub repository. It can be public or private.
 2. Sign in at vercel.com with GitHub, choose **Add New → Project** and import the repository.
 3. Leave the framework preset as **Other**, with no build command and no output directory, and click **Deploy**.
