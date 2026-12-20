@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 2 636 636" role="img" aria-labelledby="t">
+  <title id="t">Govind Solar</title>
+  <defs>
+    <linearGradient id="gs-sun" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F15A0B"/>
+      <stop offset=".55" stop-color="#FB9A12"/>
+      <stop offset="1" stop-color="#FFD21F"/>
+    </linearGradient>
+    <linearGradient id="gs-rays" x1="40" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F2620C"/>
+      <stop offset=".5" stop-color="#FFA30F"/>
+      <stop offset="1" stop-color="#FFB81A"/>
+    </linearGradient>
+    <linearGradient id="gs-panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1767D2"/>
+      <stop offset="1" stop-color="#0B3F9C"/>
+    </linearGradient>
+    <radialGradient id="gs-glint" cx="350" cy="300" r="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5FD0FF" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#5FD0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gs-leaf" x1="634" y1="310" x2="456" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A5D23A"/>
+      <stop offset="1" stop-color="#2E8B3A"/>
+    </linearGradient>
+    <linearGradient id="gs-swoosh" x1="24" y1="0" x2="590" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B2A5B"/>
+      <stop offset=".55" stop-color="#1E6B3A"/>
+      <stop offset="1" stop-color="#5DB044"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#gs-rays)" d="M181.5 332.6L42.8 340.4L178.3 309.5ZM178 299.2L98.6 282.7L179.6 278.1ZM181.4 268L52 217.3L188.1 245.6ZM192.1 236.1L126.8 188L202.3 217.5ZM208.2 209.1L111.6 109.2L223.5 191.5ZM231.1 184.5L191.8 113.7L248.2 171.9ZM257 166.7L210.7 35.7L278.3 157.1ZM288.1 153.9L281.8 73.1L308.8 149.5ZM319.1 148.4L331.4 10L342.4 148.5ZM352.7 149.7L380.5 73.6L373.4 154.3ZM383.1 157.6L451.9 36.9L404.3 167.4ZM413.1 172.7L470.1 115.1L430 185.5ZM437.5 192.6L550.3 111.4L452.7 210.3ZM458.5 218.8L534.3 190.1L468.5 237.5ZM472.5 247L608.8 220.1L478.9 269.4Z"/>
+  <circle cx="330" cy="300" r="132" fill="url(#gs-sun)"/>
+  <path fill="url(#gs-swoosh)" d="M24 392C52 492 170 590 360 598C450 601 530 585 590 538C520 566 440 576 360 572C196 566 80 500 24 392Z"/>
+  <path fill="#5DB044" d="M236 604C320 632 430 630 500 572C440 612 330 618 236 604Z"/>
+  <path fill="#fff" stroke="#0B1F4F" stroke-width="16" stroke-linejoin="round" d="M352 485L550 250L598 320L590 502L350 528Z"/>
+  <path fill="#0B1F4F" d="M398 446h21v26h-21zM425 446h21v26h-21zM398 478h21v26h-21zM425 478h21v26h-21z"/>
+  <path fill="#0B1F4F" d="M80 451L356 474L348 494L92 471Z"/>
+  <path fill="url(#gs-panel)" stroke="#0B1F4F" stroke-width="10" stroke-linejoin="round" d="M248 298L518 258L340 462L94 442Z"/>
+  <path fill="url(#gs-glint)" d="M248 298L518 258L340 462L94 442Z"/>
+  <path fill="none" stroke="#fff" stroke-opacity=".88" stroke-width="4.5" d="M293 291.3L135 445.3M338 284.7L176 448.7M383 278L217 452M428 271.3L258 455.3M473 264.7L299 458.7M209.5 334L473.5 309M171 370L429 360M132.5 406L384.5 411"/>
+  <path fill="url(#gs-leaf)" d="M456 512C452 430 520 345 634 310C640 400 580 490 456 512Z"/>
+  <path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" d="M472 498C520 442 568 384 612 336"/>
+</svg>
